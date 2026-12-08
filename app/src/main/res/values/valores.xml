@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Garfo</string>
+    <color name="lilas">#D9CCFF</color>
+    <style name="Garfo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/lilas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/lilas</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
