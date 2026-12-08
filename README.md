@@ -3,13 +3,11 @@
 App Android que mede o rosto, entende a rotina e o fio, recomenda cortes, simula e explica
 o motivo com desenhos. Versão 0.1.
 
-## Gerar o APK pelo GitHub (dá para fazer sem instalar nada)
+## Baixar o APK
 
-1. Crie um repositório no GitHub e envie todos os arquivos desta pasta, inclusive a pasta
-   escondida `.github`.
-2. Abra a aba **Actions**. A tarefa **Gerar APK** começa sozinha.
-3. Quando terminar, abra a tarefa e baixe **garfo-apk**. Dentro do zip está o `app-debug.apk`.
-4. Abra o APK no celular e permita a instalação.
+Cada envio para a `main` monta o app sozinho. O mais recente fica em
+[Releases](../../releases/latest): baixe o `garfo.apk` no celular e abra para instalar.
+Se a montagem falhar, aparece um aviso em **Issues** com o erro.
 
 ## Gerar pelo Android Studio
 
